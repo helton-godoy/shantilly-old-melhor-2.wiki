@@ -1,1 +1,3 @@
-Welcome to the shantilly wiki!
+# Shantilly Wiki
+
+Documentação em construção.
